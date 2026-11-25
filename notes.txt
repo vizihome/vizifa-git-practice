@@ -1,0 +1,1 @@
+This is a simple Git practice project for learning basic version control workflows, including making changes, committing them, reverting commits, and checking repository status.
